@@ -53,8 +53,6 @@ solutions = problem.getSolutions()
 
 # Print each full solution
 for idx, solution in enumerate(solutions, start=1):
-    print(f"\n🧩 Solution {idx}")
-    # The range should be 1 to 6 (inclusive) for 6 positions
     for i in positions:
         name = next(k for k in appname if solution[k] == i)
         devs = next(k for k in developers if solution[k] == i)
